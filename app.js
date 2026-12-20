@@ -14,6 +14,8 @@ const LANG_COLORS = {
   CSS: '#563d7c',
 };
 
+const DEFAULT_TWITTER = 'kiratsatka';
+
 const FALLBACK_PROFILE = {
   name: 'Tarık Aktaş',
   login: GITHUB_USER,
@@ -22,7 +24,7 @@ const FALLBACK_PROFILE = {
   html_url: `https://github.com/${GITHUB_USER}`,
   public_repos: 23,
   followers: 0,
-  twitter_username: null,
+  twitter_username: DEFAULT_TWITTER,
 };
 
 let allRepos = [];
@@ -63,9 +65,10 @@ function applyProfile(profile) {
   if (el.statRepos) el.statRepos.textContent = String(profile.public_repos ?? '—');
   if (el.statFollowers) el.statFollowers.textContent = String(profile.followers ?? 0);
 
-  if (el.twitter && profile.twitter_username) {
-    el.twitter.href = `https://x.com/${profile.twitter_username}`;
-    el.twitter.textContent = `@${profile.twitter_username} ↗`;
+  const twitterHandle = profile.twitter_username || DEFAULT_TWITTER;
+  if (el.twitter && twitterHandle) {
+    el.twitter.href = `https://x.com/${twitterHandle}`;
+    el.twitter.textContent = `@${twitterHandle} on X ↗`;
     el.twitter.classList.remove('hidden');
   }
 }
