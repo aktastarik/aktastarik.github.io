@@ -3,4 +3,4 @@
 Personal developer portfolio for [Tarık Aktaş](https://github.com/aktastarik), hosted on GitHub Pages.
 
 - **Live Site:** https://aktastarik.github.io/
-- **Stack:** Pure HTML, CSS, and vanilla JavaScript with live GitHub REST API repository sync (no paid services or build pipeline required).
+- **Stack:** Static HTML and CSS with a JavaScript language switch with manually curated project and contribution links.

@@ -1,193 +1,56 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Tarık Aktaş — Developer Portfolio &amp; Open Source</title>
-    <meta
-      name="description"
-      content="Tarık Aktaş (@aktastarik) — Building real-time AI voice tools, Remote MCP workflows, and open-source developer utilities."
-    />    
-    <meta name="theme-color" content="#09090b" />
-    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-    <link rel="stylesheet" href="./styles.css" />
-  </head>
-  <body>
-    <div class="bg-grid" aria-hidden="true"></div>
-    <div class="bg-glow" aria-hidden="true"></div>
-
-    <header class="topbar">
-      <div class="container topbar-inner">
-        <a href="#top" class="brand">
-          <img src="./favicon.svg" alt="" width="24" height="24" />
-          <span>aktastarik</span>
-        </a>
-        <nav class="nav" aria-label="Primary">
-          <a href="#projects">Projects</a>
-          <a href="#contributions">Contributions</a>
-          <a href="#stack">Stack</a>
-          <a href="https://github.com/aktastarik" target="_blank" rel="noopener noreferrer" class="nav-cta">GitHub</a>
-        </nav>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tarık Aktaş — @aktastarik</title>
+  <link rel="icon" href="favicon.svg?v=2">
+  <link rel="stylesheet" href="styles.css?v=2">
+  <script defer src="app.js?v=2"></script>
+</head>
+<body>
+  <header>
+    <strong>TA.</strong>
+    <a href="https://github.com/aktastarik">GitHub ↗</a>
+    <a href="https://x.com/kiratsatka">X ↗</a>
+    <div hidden>
+      <button lang="en" aria-label="English" aria-pressed="true">EN</button> /
+      <button lang="tr" aria-label="Türkçe" aria-pressed="false">TR</button>
+    </div>
+  </header>
+  <main>
+    <div class="hero">
+      <h1>Tarık Aktaş</h1>
+      <img src="orbit.svg" alt="" width="264" height="264">
+      <div lang="en">
+        <p>I build tools for voice AI and movie fans.</p>
+        <p>I translate open-source software into Turkish.</p>
       </div>
-    </header>
-
-    <main id="top" class="container">
-      <section class="hero" aria-label="Profile overview">
-        <div class="hero-main">
-          <div class="eyebrow">
-            <span class="dot" aria-hidden="true"></span>
-            <span>Open-Source Developer · Realtime AI &amp; MCP</span>
-          </div>
-          <div class="profile-row">
-            <img
-              id="profile-avatar"
-              class="avatar"
-              src="https://avatars.githubusercontent.com/u/206106837?v=4"
-              alt="Tarık Aktaş avatar"
-              width="80"
-              height="80"
-            />
-            <div>
-              <h1 id="profile-name">Tarık Aktaş</h1>
-              <p class="handle">@aktastarik</p>
-            </div>
-          </div>
-          <p id="profile-bio" class="bio">
-            Building real-time AI voice tools, Remote MCP workflows, and practical open-source developer utilities.
-          </p>
-          <div class="hero-actions">
-            <a href="#projects" class="btn btn-primary">Explore Projects</a>
-            <a
-              id="profile-github"
-              href="https://github.com/aktastarik"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn-secondary"
-            >
-              GitHub Profile ↗
-            </a>
-            <a
-              id="profile-twitter"
-              href="https://x.com/kiratsatka"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn-secondary"
-            >
-              @kiratsatka on X ↗
-            </a>
-          </div>
-        </div>
-
-        <aside class="stats-card" aria-label="GitHub metrics">
-          <div class="stat">
-            <span class="stat-label">Public Repositories</span>
-            <strong id="stat-repos" class="stat-value">—</strong>
-          </div>
-          <div class="stat">
-            <span class="stat-label">Total Stars</span>
-            <strong id="stat-stars" class="stat-value">—</strong>
-          </div>
-          <div class="stat">
-            <span class="stat-label">Followers</span>
-            <strong id="stat-followers" class="stat-value">—</strong>
-          </div>
-          <div class="stat">
-            <span class="stat-label">Merged OSS PRs</span>
-            <strong class="stat-value">3+</strong>
-          </div>
-          <p id="api-status" class="api-status">Syncing live data from GitHub API…</p>
-        </aside>
-      </section>
-
-      <section id="projects" class="section">
-        <div class="section-head">
-          <div>
-            <h2>Open-Source Repositories</h2>
-            <p class="section-sub">Automatically loaded from the GitHub API.</p>
-          </div>
-          <div class="controls">
-            <div class="tabs" role="tablist" aria-label="Repository filter">
-              <button type="button" class="tab active" data-filter="all" role="tab" aria-selected="true">All</button>
-              <button type="button" class="tab" data-filter="original" role="tab" aria-selected="false">Original</button>
-              <button type="button" class="tab" data-filter="forks" role="tab" aria-selected="false">Forks</button>
-            </div>
-            <input
-              id="repo-search"
-              type="search"
-              class="search-input"
-              placeholder="Filter by name or language…"
-              aria-label="Filter repositories"
-            />
-          </div>
-        </div>
-
-        <div id="repo-grid" class="repo-grid" aria-live="polite">
-          <div class="skeleton-card"></div>
-          <div class="skeleton-card"></div>
-          <div class="skeleton-card"></div>
-        </div>
-      </section>
-
-      <section id="contributions" class="section">
-        <div class="section-head">
-          <div>
-            <h2>Selected Upstream Contributions</h2>
-            <p class="section-sub">Merged pull requests across active open-source projects.</p>
-          </div>
-        </div>
-        <div class="contrib-grid">
-          <a class="contrib-card" href="https://github.com/CDrummond/lms-material/pull/1355" target="_blank" rel="noopener noreferrer">
-            <div class="contrib-top">
-              <span class="repo-title">CDrummond/lms-material</span>
-              <span class="pill pill-merged">Merged · #1355</span>
-            </div>
-            <p>Added Turkish localization for Lyrion Music Server Material Skin.</p>
-          </a>
-          <a class="contrib-card" href="https://github.com/h44z/wg-portal/pull/801" target="_blank" rel="noopener noreferrer">
-            <div class="contrib-top">
-              <span class="repo-title">h44z/wg-portal</span>
-              <span class="pill pill-merged">Merged · #801</span>
-            </div>
-            <p>Added Turkish localization for WireGuard Configuration Portal.</p>
-          </a>
-          <a class="contrib-card" href="https://github.com/FreshRSS/Extensions/pull/615" target="_blank" rel="noopener noreferrer">
-            <div class="contrib-top">
-              <span class="repo-title">FreshRSS/Extensions</span>
-              <span class="pill pill-merged">Merged · #615</span>
-            </div>
-            <p>Added Turkish localization for official FreshRSS extensions.</p>
-          </a>
-        </div>
-      </section>
-
-      <section id="stack" class="section">
-        <div class="section-head">
-          <div>
-            <h2>Core Stack &amp; Focus</h2>
-            <p class="section-sub">Technologies used across recent builds and open-source work.</p>
-          </div>
-        </div>
-        <ul class="stack-list">
-          <li>TypeScript</li>
-          <li>React &amp; Vite</li>
-          <li>Tailwind CSS</li>
-          <li>Node.js</li>
-          <li>Python</li>
-          <li>Kotlin</li>
-          <li>Realtime WebSockets</li>
-          <li>Remote MCP</li>
-          <li>GitHub Actions</li>
-        </ul>
-      </section>
-    </main>
-
-    <footer class="footer">
-      <div class="container footer-inner">
-        <span>© <span id="year">2026</span> Tarık Aktaş</span>
-        <span>Hosted on GitHub Pages · Live GitHub REST API</span>
+      <div lang="tr">
+        <p>Sesli yapay zekâ uygulamaları ve sinemaseverler için araçlar geliştiriyorum.</p>
+        <p>Açık kaynaklı yazılımları Türkçeye çeviriyorum.</p>
       </div>
-    </footer>
-
-    <script src="./app.js" defer></script>
-  </body>
+    </div>
+    <section>
+      <h2>01 / <span lang="en">My project</span><span lang="tr">Projem</span></h2>
+      <a class="project" href="https://github.com/aktastarik/Trakt.tv-to-letterboxd-data-transfer-scripti">
+        <b>Trakt → Letterboxd</b> GitHub ↗
+      </a>
+      <p lang="en">An early Python prototype for transferring movie ratings to Letterboxd.</p>
+      <p lang="tr">Film puanlarını Letterboxd’a aktarmak için Python ile yazdığım erken aşamadaki bir prototip.</p>
+    </section>
+    <section>
+      <h2>02 / <span lang="en">Turkish translations for other projects</span><span lang="tr">Diğer projelere Türkçe çeviri katkılarım</span></h2>
+      <a href="https://github.com/FreshRSS/Extensions/pull/615">FreshRSS / Extensions
+        <small><span lang="en">Merged</span><span lang="tr">Birleştirildi</span> #615 ↗</small>
+      </a>
+      <a href="https://github.com/h44z/wg-portal/pull/801">h44z / wg-portal
+        <small><span lang="en">Merged</span><span lang="tr">Birleştirildi</span> #801 ↗</small>
+      </a>
+      <a href="https://github.com/CDrummond/lms-material/pull/1355">CDrummond / lms-material
+        <small><span lang="en">Merged</span><span lang="tr">Birleştirildi</span> #1355 ↗</small>
+      </a>
+    </section>
+  </main>
+</body>
 </html>
