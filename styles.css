@@ -58,6 +58,10 @@ section a {
   padding: .4rem 0;
 }
 .project { padding: .85rem 0 0; }
+article { border-bottom: var(--line); padding: .2rem 0 .6rem; }
+h3 { margin: 0; font-size: 1.55em; }
+.links { display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin-top: .4rem; }
+.links a:first-child { font-weight: bold; }
 b { font-size: 1.4em; }
 @media (max-width: 40rem) {
   body { padding: 1rem 5vw 2rem; }
