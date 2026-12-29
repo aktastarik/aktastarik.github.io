@@ -57,6 +57,12 @@ section a {
   gap: .3rem 1rem;
   padding: .4rem 0;
 }
+.more {
+  margin-top: .75rem;
+  padding-top: .85rem;
+  border-top: var(--line);
+  color: var(--muted);
+}
 .project { padding: .85rem 0 0; }
 article { border-bottom: var(--line); padding: .2rem 0 .6rem; }
 h3 { margin: 0; font-size: 1.55em; }
