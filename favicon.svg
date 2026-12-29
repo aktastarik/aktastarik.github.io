@@ -1,6 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="16" fill="#0b1017"/>
-  <rect x="2" y="2" width="60" height="60" rx="14" fill="none" stroke="#1e293b" stroke-width="2"/>
-  <text x="11" y="42" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="800" fill="#f8fafc">TA</text>
-  <circle cx="51" cy="40" r="4.5" fill="#34d399"/>
+  <rect width="64" height="64" rx="14" fill="#09090b"/>
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="none" stroke="#f59e0b" stroke-opacity="0.55" stroke-width="2"/>
+  <rect x="8" y="8" width="6" height="4" rx="1" fill="#27272a"/>
+  <rect x="20" y="8" width="6" height="4" rx="1" fill="#27272a"/>
+  <rect x="38" y="8" width="6" height="4" rx="1" fill="#27272a"/>
+  <rect x="50" y="8" width="6" height="4" rx="1" fill="#27272a"/>
+  <text x="11" y="45" font-family="system-ui, -apple-system, sans-serif" font-size="27" font-weight="800" fill="#fafaf9">TA</text>
+  <circle cx="51" cy="43" r="4.5" fill="#f59e0b"/>
 </svg>

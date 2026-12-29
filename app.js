@@ -12,7 +12,7 @@ function selectLanguage(language) {
 function applyTheme(theme) {
   document.documentElement.dataset.theme = theme;
   const meta = document.querySelector('meta[name="theme-color"]');
-  if (meta) meta.setAttribute('content', theme === 'light' ? '#f8fafc' : '#0b0f14');
+  if (meta) meta.setAttribute('content', theme === 'light' ? '#f6f3ec' : '#09090b');
 }
 
 try {

@@ -3,22 +3,30 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Tarık Aktaş — Open-source contributor building developer tools, Orca plugins, MCP integrations, and Turkish localizations.">
-  <meta name="theme-color" content="#0b0f14">
-  <title>Tarık Aktaş — @aktastarik</title>
-  <link rel="icon" href="favicon.svg?v=3">
+  <meta name="description" content="Tarık Aktaş — i like movies. Open-source developer building Orca plugins, MCP integrations, bug fixes, and Turkish localizations.">
+  <meta name="theme-color" content="#09090b">
+  <title>Tarık Aktaş — Code &amp; Cinema</title>
+  <link rel="icon" href="favicon.svg?v=4">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=5">
-  <script defer src="app.js?v=3"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=6">
+  <script defer src="app.js?v=4"></script>
 </head>
 <body>
-  <div class="bg-mesh" aria-hidden="true"></div>
+  <div class="projector-bg" aria-hidden="true"></div>
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <div class="filmstrip-rail" aria-hidden="true">
+    <div class="sprockets"></div>
+  </div>
+
   <div class="shell">
     <header class="topbar">
       <a class="brand" href="#top" aria-label="Tarık Aktaş">
-        <span>TA</span><i class="brand-dot" aria-hidden="true"></i>
+        <span class="brand-mark">TA</span>
+        <span class="brand-sep">//</span>
+        <span class="brand-fps">24FPS</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
         <a href="https://github.com/aktastarik" target="_blank" rel="noopener">GitHub ↗</a>
@@ -29,7 +37,7 @@
           <button type="button" lang="en" aria-label="English" aria-pressed="true">EN</button>
           <button type="button" lang="tr" aria-label="Türkçe" aria-pressed="false">TR</button>
         </div>
-        <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle color theme" title="Toggle theme">
+        <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle Theater / Matinee theme" title="Theater / Matinee">
           <span class="icon-sun" aria-hidden="true">☀</span>
           <span class="icon-moon" aria-hidden="true">☾</span>
         </button>
@@ -39,52 +47,71 @@
     <main id="top">
       <section class="hero">
         <div class="hero-copy">
-          <div class="pill">
-            <span class="pill-dot" aria-hidden="true"></span>
-            <span lang="en">Open-source contributor · Bursa, TR</span>
-            <span lang="tr">Açık kaynak katkıcısı · Bursa, TR</span>
+          <div class="rec-pill">
+            <span class="rec-dot" aria-hidden="true"></span>
+            <span lang="en">REC · BURSA, TR · OPEN SOURCE</span>
+            <span lang="tr">KAYIT · BURSA, TR · AÇIK KAYNAK</span>
           </div>
+
           <h1>Tarık Aktaş</h1>
-          <div lang="en">
-            <p class="lead">Developer tools, Orca plugins, MCP integrations, and Turkish localizations.</p>
-          </div>
-          <div lang="tr">
-            <p class="lead">Geliştirici araçları, Orca eklentileri, MCP entegrasyonları ve Türkçe çeviriler.</p>
-          </div>
-          <div class="stats">
-            <div class="stat">
+
+          <p class="cinema-quote" lang="en">
+            <em>“i like movies”</em> — and I ship open-source developer tools.
+          </p>
+          <p class="cinema-quote" lang="tr">
+            <em>“i like movies”</em> — ve açık kaynak geliştirici araçları yaparım.
+          </p>
+
+          <p class="lead" lang="en">
+            Building Orca plugins, MCP integrations, upstream bug fixes, and Turkish subtitles for open-source software.
+          </p>
+          <p class="lead" lang="tr">
+            Orca eklentileri, MCP entegrasyonları, hata düzeltmeleri ve açık kaynak yazılımlar için Türkçe çeviriler geliştiriyorum.
+          </p>
+
+          <div class="reel-stats">
+            <div class="reel-stat">
+              <small>REEL 01</small>
               <strong>29</strong>
               <span lang="en">Merged PRs</span>
               <span lang="tr">Birleşen PR</span>
             </div>
-            <div class="stat">
+            <div class="reel-stat">
+              <small>REEL 02</small>
               <strong>26</strong>
-              <span lang="en">TR Translations</span>
+              <span lang="en">TR Locales</span>
               <span lang="tr">TR Çeviri</span>
             </div>
-            <div class="stat">
-              <strong>2</strong>
-              <span lang="en">Featured Tools</span>
-              <span lang="tr">Öne Çıkan Proje</span>
+            <div class="reel-stat">
+              <small>REEL 03</small>
+              <strong>24<abbr>fps</abbr></strong>
+              <span lang="en">Code &amp; Film</span>
+              <span lang="tr">Kod &amp; Sinema</span>
             </div>
           </div>
         </div>
-        <div class="hero-visual">
-          <img src="emblem.svg?v=1" alt="" width="320" height="240">
+
+        <div class="hero-slate">
+          <img src="clapper.svg?v=1" alt="" width="360" height="270">
         </div>
       </section>
 
       <section class="section">
         <div class="section-head">
-          <span class="section-num">01</span>
-          <h2><span lang="en">Projects</span><span lang="tr">Projelerim</span></h2>
+          <span class="scene-tag">SCENE 01</span>
+          <h2>
+            <span lang="en">Now Showing · Projects</span>
+            <span lang="tr">Vizyonda · Projelerim</span>
+          </h2>
         </div>
-        <div class="project-grid">
-          <article class="card card-featured">
-            <div class="card-top">
-              <h3>Tinydroid Orca</h3>
-              <span class="badge badge-accent"><span lang="en">Featured</span><span lang="tr">Öne Çıkan</span></span>
+
+        <div class="ticket-grid">
+          <article class="ticket ticket-featured">
+            <div class="ticket-meta">
+              <span class="ticket-code">FEATURE FILM · 2026</span>
+              <span class="status-live">● LIVE</span>
             </div>
+            <h3>Tinydroid Orca</h3>
             <p lang="en">Live interactive Android device preview inside Orca with a FastMCP server for UI automation, screenshots, and ADB control.</p>
             <p lang="tr">Orca yan panelinde canlı ve etkileşimli Android cihaz önizlemesi sunan eklenti; UI otomasyonu, ekran görüntüsü ve ADB kontrolü için FastMCP sunucusu içerir.</p>
             <div class="tags">
@@ -93,30 +120,32 @@
               <span>FastMCP</span>
               <span>Android / ADB</span>
             </div>
-            <div class="card-actions">
-              <a class="btn btn-primary" href="https://github.com/aktastarik/tinydroid-orca" target="_blank" rel="noopener">
+            <div class="ticket-actions">
+              <a class="btn btn-amber" href="https://github.com/aktastarik/tinydroid-orca" target="_blank" rel="noopener">
                 <span lang="en">Source Code ↗</span><span lang="tr">Kaynak Kod ↗</span>
               </a>
-              <a class="btn btn-ghost" href="https://orca.dev/plugins/aktastarik/tinydroid-orca" target="_blank" rel="noopener">
+              <a class="btn btn-outline" href="https://orca.dev/plugins/aktastarik/tinydroid-orca" target="_blank" rel="noopener">
                 <span lang="en">Orca Plugin ↗</span><span lang="tr">Orca Eklentisi ↗</span>
               </a>
             </div>
           </article>
 
-          <article class="card">
-            <div class="card-top">
-              <h3>Trakt → Letterboxd</h3>
-              <span class="badge">CLI</span>
+          <article class="ticket">
+            <div class="ticket-meta">
+              <span class="ticket-code">SHORT FILM · CINEMA CLI</span>
+              <span class="status-muted">PYTHON</span>
             </div>
-            <p lang="en">An early Python prototype for exporting Trakt.tv movie history, ratings, and lists to CSV for Letterboxd import.</p>
-            <p lang="tr">Trakt.tv film geçmişi, puanları ve listelerini Letterboxd’a aktarmak için CSV çıktısı üreten erken aşama Python prototipi.</p>
+            <h3>Trakt → Letterboxd</h3>
+            <p lang="en">An early Python tool for exporting Trakt.tv movie watch history, ratings, and lists to CSV for Letterboxd import.</p>
+            <p lang="tr">Trakt.tv film izleme geçmişi, puanları ve listelerini Letterboxd’a aktarmak için CSV üreten erken aşama Python aracı.</p>
             <div class="tags">
               <span>Python</span>
-              <span>CSV Export</span>
-              <span>CLI</span>
+              <span>Letterboxd</span>
+              <span>Trakt.tv</span>
+              <span>CSV</span>
             </div>
-            <div class="card-actions">
-              <a class="btn btn-ghost" href="https://github.com/aktastarik/Trakt.tv-to-letterboxd-data-transfer-scripti" target="_blank" rel="noopener">
+            <div class="ticket-actions">
+              <a class="btn btn-outline" href="https://github.com/aktastarik/Trakt.tv-to-letterboxd-data-transfer-scripti" target="_blank" rel="noopener">
                 GitHub ↗
               </a>
             </div>
@@ -126,80 +155,91 @@
 
       <section class="section">
         <div class="section-head">
-          <span class="section-num">02</span>
-          <h2><span lang="en">Code Contributions</span><span lang="tr">Kod Katkılarım</span></h2>
+          <span class="scene-tag">SCENE 02</span>
+          <h2>
+            <span lang="en">Director’s Cut · Code Contributions</span>
+            <span lang="tr">Yönetmen Kurgusu · Kod Katkılarım</span>
+          </h2>
         </div>
-        <div class="list-stack">
-          <a class="row-card" href="https://github.com/Rover1218/PixelPerch/pull/398" target="_blank" rel="noopener">
-            <div>
+
+        <div class="credit-stack">
+          <a class="credit-row" href="https://github.com/Rover1218/PixelPerch/pull/398" target="_blank" rel="noopener">
+            <div class="credit-main">
               <strong>Rover1218 / PixelPerch</strong>
               <p lang="en">Show tray icons on the dock on Windows 10</p>
               <p lang="tr">Windows 10 dock üzerinde sistem tepsisi simgelerini gösterme düzeltmesi</p>
             </div>
-            <span class="pr-chip"><span lang="en">Merged</span><span lang="tr">Birleşti</span> #398 ↗</span>
+            <span class="pr-badge"><span lang="en">MERGED</span><span lang="tr">BİRLEŞTİ</span> #398 ↗</span>
           </a>
-          <a class="row-card" href="https://github.com/Rover1218/PixelPerch/pull/400" target="_blank" rel="noopener">
-            <div>
+
+          <a class="credit-row" href="https://github.com/Rover1218/PixelPerch/pull/400" target="_blank" rel="noopener">
+            <div class="credit-main">
               <strong>Rover1218 / PixelPerch</strong>
               <p lang="en">Target the right dock and button slot on HSHELL_GETMINRECT</p>
               <p lang="tr">HSHELL_GETMINRECT için doğru dock ve düğme konumu hedeflemesi</p>
             </div>
-            <span class="pr-chip"><span lang="en">Merged</span><span lang="tr">Birleşti</span> #400 ↗</span>
+            <span class="pr-badge"><span lang="en">MERGED</span><span lang="tr">BİRLEŞTİ</span> #400 ↗</span>
           </a>
-          <a class="row-card" href="https://github.com/sumamakhan761/tryinstance/pull/130" target="_blank" rel="noopener">
-            <div>
+
+          <a class="credit-row" href="https://github.com/sumamakhan761/tryinstance/pull/130" target="_blank" rel="noopener">
+            <div class="credit-main">
               <strong>sumamakhan761 / tryinstance</strong>
               <p lang="en">Enforce exact URL allowlist matching in sanitizeDmOutput</p>
               <p lang="tr">sanitizeDmOutput içinde tam URL izin listesi eşleştirmesi</p>
             </div>
-            <span class="pr-chip"><span lang="en">Merged</span><span lang="tr">Birleşti</span> #130 ↗</span>
+            <span class="pr-badge"><span lang="en">MERGED</span><span lang="tr">BİRLEŞTİ</span> #130 ↗</span>
           </a>
         </div>
       </section>
 
       <section class="section">
         <div class="section-head">
-          <span class="section-num">03</span>
-          <h2><span lang="en">Turkish Translations</span><span lang="tr">Türkçe Çeviri Katkılarım</span></h2>
+          <span class="scene-tag">SCENE 03</span>
+          <h2>
+            <span lang="en">Subtitles · Turkish Localizations</span>
+            <span lang="tr">Altyazı · Türkçe Çeviri Katkılarım</span>
+          </h2>
         </div>
-        <div class="i18n-grid">
-          <a class="mini-card" href="https://github.com/FreshRSS/Extensions/pull/615" target="_blank" rel="noopener">
+
+        <div class="subs-grid">
+          <a class="sub-card" href="https://github.com/FreshRSS/Extensions/pull/615" target="_blank" rel="noopener">
             <span>FreshRSS / Extensions</span><small>#615 ↗</small>
           </a>
-          <a class="mini-card" href="https://github.com/h44z/wg-portal/pull/801" target="_blank" rel="noopener">
+          <a class="sub-card" href="https://github.com/h44z/wg-portal/pull/801" target="_blank" rel="noopener">
             <span>h44z / wg-portal</span><small>#801 ↗</small>
           </a>
-          <a class="mini-card" href="https://github.com/CDrummond/lms-material/pull/1355" target="_blank" rel="noopener">
+          <a class="sub-card" href="https://github.com/CDrummond/lms-material/pull/1355" target="_blank" rel="noopener">
             <span>CDrummond / lms-material</span><small>#1355 ↗</small>
           </a>
-          <a class="mini-card" href="https://github.com/thomasloven/hass-browser_mod/pull/1449" target="_blank" rel="noopener">
+          <a class="sub-card" href="https://github.com/thomasloven/hass-browser_mod/pull/1449" target="_blank" rel="noopener">
             <span>thomasloven / hass-browser_mod</span><small>#1449 ↗</small>
           </a>
-          <a class="mini-card" href="https://github.com/leikoilja/ha-google-home/pull/1324" target="_blank" rel="noopener">
+          <a class="sub-card" href="https://github.com/leikoilja/ha-google-home/pull/1324" target="_blank" rel="noopener">
             <span>leikoilja / ha-google-home</span><small>#1324 ↗</small>
           </a>
-          <a class="mini-card" href="https://github.com/bertel2020/HA-Housekeeper/pull/60" target="_blank" rel="noopener">
+          <a class="sub-card" href="https://github.com/bertel2020/HA-Housekeeper/pull/60" target="_blank" rel="noopener">
             <span>bertel2020 / HA-Housekeeper</span><small>#60 ↗</small>
           </a>
-          <a class="mini-card" href="https://github.com/EchoMusicApp/Echo-Music/pull/1201" target="_blank" rel="noopener">
+          <a class="sub-card" href="https://github.com/EchoMusicApp/Echo-Music/pull/1201" target="_blank" rel="noopener">
             <span>EchoMusicApp / Echo-Music</span><small>#1201 ↗</small>
           </a>
-          <a class="mini-card" href="https://github.com/Xoshbin/asyar/pull/1187" target="_blank" rel="noopener">
+          <a class="sub-card" href="https://github.com/Xoshbin/asyar/pull/1187" target="_blank" rel="noopener">
             <span>Xoshbin / asyar</span><small>#1187 ↗</small>
           </a>
         </div>
-        <a class="cta-bar" href="https://github.com/search?q=type%3Apr+author%3Aaktastarik+is%3Amerged+is%3Apublic+-user%3Aaktastarik&amp;type=pullrequests" target="_blank" rel="noopener">
-          <span lang="en">Browse all 29 merged open-source PRs on GitHub</span>
-          <span lang="tr">GitHub’daki 29 birleştirilen açık kaynak PR’ının tamamını gör</span>
-          <small>GitHub ↗</small>
+
+        <a class="roll-credits" href="https://github.com/search?q=type%3Apr+author%3Aaktastarik+is%3Amerged+is%3Apublic+-user%3Aaktastarik&amp;type=pullrequests" target="_blank" rel="noopener">
+          <span lang="en">Roll full credits — browse all 29 merged PRs on GitHub</span>
+          <span lang="tr">Tüm jeneriği aç — GitHub’daki 29 birleştirilen PR’ı gör</span>
+          <small>GITHUB ↗</small>
         </a>
       </section>
     </main>
 
     <footer class="footer">
-      <span>© Tarık Aktaş</span>
-      <span lang="en">Static HTML · Zero frameworks · Dark &amp; Light</span>
-      <span lang="tr">Statik HTML · Sıfır çerçeve · Koyu &amp; Açık tema</span>
+      <span class="fin">FIN.</span>
+      <span lang="en">Tarık Aktaş · 35mm Noir &amp; Terminal · Zero frameworks</span>
+      <span lang="tr">Tarık Aktaş · 35mm Sinema &amp; Terminal · Sıfır çerçeve</span>
     </footer>
   </div>
 </body>
